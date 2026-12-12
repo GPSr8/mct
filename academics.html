@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academics — Department of MCT, DIU</title>
+  <meta name="description" content="BSc in Multimedia and Creative Technology academic tracks: 3D Animation, VFX, AR/VR, Video Editing, Game Development, and UI/UX.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("mct-diu-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.lang = localStorage.getItem("mct-diu-lang") === "bn" ? "bn" : "en";
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data/content.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="academics"
+      data-title-en="Academics — Department of MCT, DIU"
+      data-title-bn="একাডেমিক — এমসিটি, ডিআইইউ">
+
+  <div id="header-slot"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow" data-i18n="nav.academics">Academics</span>
+        <h1 data-i18n="academics.title">Academics &amp; BSc in MCT</h1>
+        <p class="lead" data-i18n="academics.lead"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="glass-card" style="margin-bottom:2.25rem;">
+          <div class="card-body" style="padding:2rem;">
+            <h2 data-i18n="academics.overviewTitle">Program Highlights</h2>
+            <p class="lead" data-i18n="academics.overviewText"></p>
+            <div class="btn-group" style="margin-top:1rem;">
+              <a href="https://admission.daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" data-i18n="nav.apply">Apply Now</a>
+              <a href="resources.html" class="btn btn--secondary" data-i18n="nav.resources">Resources</a>
+            </div>
+          </div>
+        </article>
+
+        <h2 style="margin-bottom:1.5rem;" data-i18n="home.programsTitle">Six Creative-Tech Pathways</h2>
+        <div class="grid grid-3 reveal" id="academics-programs"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+</body>
+</html>

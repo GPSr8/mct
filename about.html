@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Department of MCT, DIU</title>
+  <meta name="description" content="Mission, vision, and leadership of the Department of Multimedia and Creative Technology at Daffodil International University.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("mct-diu-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.lang = localStorage.getItem("mct-diu-lang") === "bn" ? "bn" : "en";
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data/content.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="about"
+      data-title-en="About — Department of MCT, DIU"
+      data-title-bn="বিভাগ সম্পর্কে — এমসিটি, ডিআইইউ">
+
+  <div id="header-slot"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow" data-i18n="nav.about">About</span>
+        <h1 data-i18n="about.title">About the Department of MCT</h1>
+        <p class="lead" data-i18n="about.lead"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2 reveal" style="margin-bottom:2.5rem;">
+          <article class="glass-card">
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
+              <h2 data-i18n="about.missionTitle">Our Mission</h2>
+              <p data-i18n="about.missionText"></p>
+            </div>
+          </article>
+          <article class="glass-card">
+            <div class="card-body">
+              <div class="card-icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></div>
+              <h2 data-i18n="about.visionTitle">Our Vision</h2>
+              <p data-i18n="about.visionText"></p>
+            </div>
+          </article>
+        </div>
+
+        <article class="glass-card reveal">
+          <div class="grid grid-2" style="align-items:center;">
+            <div class="card-media" style="height:100%;">
+              <img src="assets/images/campus-diu.webp" alt="Daffodil Smart City campus building" width="1200" height="675" loading="lazy">
+            </div>
+            <div class="card-body" style="padding:2rem;">
+              <span class="eyebrow" data-i18n="about.headTitle">Message from the Head of Department</span>
+              <blockquote style="margin:0.5rem 0 1rem;padding-left:1rem;border-left:4px solid var(--primary);font-size:1.12rem;font-weight:600;color:var(--text-heading);" data-i18n="about.headQuote"></blockquote>
+              <strong style="color:var(--primary);" data-i18n="about.headName"></strong>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+</body>
+</html>

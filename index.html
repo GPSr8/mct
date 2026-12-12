@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of MCT — Daffodil International University</title>
+  <meta name="description" content="Modern redesign of the Department of Multimedia and Creative Technology (MCT), Daffodil International University.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("mct-diu-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.lang = localStorage.getItem("mct-diu-lang") === "bn" ? "bn" : "en";
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data/content.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home"
+      data-title-en="Department of MCT — Daffodil International University"
+      data-title-bn="এমসিটি বিভাগ — ড্যাফোডিল ইন্টারন্যাশনাল ইউনিভার্সিটি">
+
+  <div id="header-slot"></div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> <span data-i18n="home.eyebrow"></span></span>
+          <h1 data-i18n="home.heroTitle">Shape the Future of Creative Technology</h1>
+          <p class="lead" style="margin-bottom:1.6rem;" data-i18n="home.heroDesc"></p>
+          <div class="btn-group">
+            <a href="https://admission.daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+              <span data-i18n="home.heroPrimary">Apply Now</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="academics.html" class="btn btn--secondary" data-i18n="home.heroSecondary">Explore Academics</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/images/hero-mct.webp" alt="MCT students collaborating on creative media projects" width="1400" height="800">
+          <div class="hero-float-pill">
+            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            <span data-i18n="home.heroPill">Studio-Driven BSc · Daffodil Smart City</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Stats Counters -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="stats-strip reveal" id="home-stats"></div>
+      </div>
+    </section>
+
+    <!-- 6 Program Cards -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="home.programsEyebrow">Specializations</span>
+            <h2 data-i18n="home.programsTitle">Six Creative-Tech Pathways</h2>
+          </div>
+          <a href="academics.html" class="btn btn--secondary" data-i18n="home.viewAll">View All</a>
+        </div>
+        <div class="grid grid-3 reveal" id="home-programs"></div>
+      </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="home.newsEyebrow">Latest Updates</span>
+            <h2 data-i18n="home.newsTitle">Department News</h2>
+          </div>
+          <a href="news.html" class="btn btn--secondary" data-i18n="home.viewAll">View All</a>
+        </div>
+        <div class="grid grid-3 reveal" id="home-news"></div>
+      </div>
+    </section>
+
+    <!-- Scholarship Banner -->
+    <section class="section" style="padding-block:1rem 3rem;">
+      <div class="container">
+        <div class="scholarship-banner reveal">
+          <div style="max-width:60ch;">
+            <span class="eyebrow" style="background:rgba(255,255,255,0.18);color:#FFFFFF;" data-i18n="home.scholarshipEyebrow">Merit &amp; Talent Support</span>
+            <h2 data-i18n="home.scholarshipTitle">60%+ Students Receive Tuition Waivers — Up to 100%</h2>
+            <p data-i18n="home.scholarshipDesc"></p>
+          </div>
+          <a href="https://admission.daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer" class="btn btn--light" data-i18n="home.scholarshipBtn">Check Admission &amp; Waivers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="home.eventsEyebrow">Campus Calendar</span>
+            <h2 data-i18n="home.eventsTitle">Upcoming Events</h2>
+          </div>
+          <a href="events.html" class="btn btn--secondary" data-i18n="home.viewAll">View All</a>
+        </div>
+        <div class="grid grid-3 reveal" id="home-events"></div>
+      </div>
+    </section>
+
+    <!-- Quick Links Row -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow" data-i18n="home.quickEyebrow">Student &amp; Applicant Hub</span>
+        <h2 style="margin-bottom:1.5rem;" data-i18n="home.quickTitle">Quick Links</h2>
+        <div class="quick-links-grid reveal">
+          <a class="quick-link-tile" href="https://admission.daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+            <span data-i18n="quick.admission">Admission</span>
+          </a>
+          <a class="quick-link-tile" href="https://daffodilvarsity.edu.bd/tuition-fees" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-calculator" aria-hidden="true"></i>
+            <span data-i18n="quick.tuition">Tuition</span>
+          </a>
+          <a class="quick-link-tile" href="https://daffodilvarsity.edu.bd/scholarship" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-award" aria-hidden="true"></i>
+            <span data-i18n="quick.scholarship">Scholarship</span>
+          </a>
+          <a class="quick-link-tile" href="https://studentportal.diu.edu.bd/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-id-card" aria-hidden="true"></i>
+            <span data-i18n="quick.portal">Student Portal</span>
+          </a>
+          <a class="quick-link-tile" href="https://elearn.daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+            <span data-i18n="quick.elearn">e-Learn</span>
+          </a>
+          <a class="quick-link-tile" href="https://library.daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-book" aria-hidden="true"></i>
+            <span data-i18n="quick.library">Library</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+</body>
+</html>

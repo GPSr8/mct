@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Department of MCT, DIU</title>
+  <meta name="description" content="Contact the Department of Multimedia and Creative Technology at Daffodil International University, Dhaka.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("mct-diu-theme");
+      var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.lang = localStorage.getItem("mct-diu-lang") === "bn" ? "bn" : "en";
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="data/content.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact"
+      data-title-en="Contact — Department of MCT, DIU"
+      data-title-bn="যোগাযোগ — এমসিটি, ডিআইইউ">
+
+  <div id="header-slot"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow" data-i18n="nav.contact">Contact</span>
+        <h1 data-i18n="contact.title">Contact the Department</h1>
+        <p class="lead" data-i18n="contact.lead"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2" style="align-items:start;">
+          <form id="contact-form" class="glass-card" style="padding:1.75rem;" novalidate>
+            <h2 style="font-size:1.45rem;margin-bottom:1.15rem;" data-i18n="contact.formTitle">Send Us a Message</h2>
+            <div style="display:grid;gap:1rem;">
+              <div class="field">
+                <label for="c-name" data-i18n="contact.name">Full Name</label>
+                <input type="text" id="c-name" class="input" required aria-describedby="c-name-err">
+                <span class="error-msg" id="c-name-err" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="c-email" data-i18n="contact.email">Email Address</label>
+                <input type="email" id="c-email" class="input" required aria-describedby="c-email-err">
+                <span class="error-msg" id="c-email-err" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="c-subject" data-i18n="contact.subject">Subject</label>
+                <input type="text" id="c-subject" class="input" required aria-describedby="c-subject-err">
+                <span class="error-msg" id="c-subject-err" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="c-message" data-i18n="contact.message">Message</label>
+                <textarea id="c-message" class="textarea" required aria-describedby="c-message-err"></textarea>
+                <span class="error-msg" id="c-message-err" role="alert"></span>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary" style="margin-top:1.2rem;" data-i18n="contact.submit">Send Message</button>
+            <div class="success-box" id="contact-success" role="status" aria-live="polite" hidden></div>
+          </form>
+
+          <article class="glass-card" style="padding:1.75rem;">
+            <h2 style="font-size:1.45rem;margin-bottom:1rem;" data-i18n="contact.officeTitle">Department Office</h2>
+            <p><i class="fa-solid fa-location-dot" style="color:var(--primary);margin-right:0.45rem;" aria-hidden="true"></i> <span data-i18n="contact.address"></span></p>
+            <p><i class="fa-solid fa-clock" style="color:var(--primary);margin-right:0.45rem;" aria-hidden="true"></i> <span data-i18n="contact.hours"></span></p>
+            <!-- TODO: Replace with official MCT department extension & email if updated -->
+            <p><i class="fa-solid fa-envelope" style="color:var(--primary);margin-right:0.45rem;" aria-hidden="true"></i> <a href="mailto:mct@diu.edu.bd">mct@diu.edu.bd</a></p>
+            <p><i class="fa-solid fa-phone" style="color:var(--primary);margin-right:0.45rem;" aria-hidden="true"></i> <a href="tel:+8809617901212">+880 9617-901212</a></p>
+            <div style="margin-top:1.25rem;border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--border);">
+              <iframe title="Daffodil Smart City Map" src="https://www.openstreetmap.org/export/embed.html?bbox=90.310%2C23.870%2C90.330%2C23.884&layer=mapnik&marker=23.8769%2C90.3202" width="100%" height="240" style="border:0;display:block;" loading="lazy"></iframe>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+</body>
+</html>
